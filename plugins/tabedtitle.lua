@@ -40,4 +40,6 @@ function PLUGIN:InitializedPlugins()
 			net.WriteString("")
 		net.SendToServer()
     end
+
+    menuPanel.pathed = true
 end
